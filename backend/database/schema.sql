@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS users;
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  contact VARCHAR(255) UNIQUE NOT NULL, 
+  password VARCHAR(255) NOT NULL,
+  otp VARCHAR(6),
+  otp_expiry BIGINT,
+  is_verified TINYINT(1) DEFAULT 0
+);
